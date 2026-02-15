@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Automation Suite" parallel="methods" thread-count="1">
+    <listeners>
+        <listener class-name="com.demoblaze.listeners.TestListener"/>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="Regression Tests">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="com.demoblaze.tests.SignupTests"/>
+            <class name="com.demoblaze.tests.LoginTests"/>
+            <class name="com.demoblaze.tests.ProductTests"/>
+            <class name="com.demoblaze.tests.CartTests"/>
+            <class name="com.demoblaze.tests.OrderTests"/>
+            <class name="com.demoblaze.tests.UIBehaviorTests"/>
+        </classes>
+    </test>
+</suite>
